@@ -1,0 +1,485 @@
+D:\Lap Trinh WinForm\DoAn\bin\Debug\DoAn.exe.config
+D:\Lap Trinh WinForm\DoAn\bin\Debug\DoAn.exe
+D:\Lap Trinh WinForm\DoAn\bin\Debug\DoAn.pdb
+D:\Lap Trinh WinForm\DoAn\bin\Debug\Guna.UI2.dll
+D:\Lap Trinh WinForm\DoAn\obj\Debug\DoAn.csproj.AssemblyReference.cache
+D:\Lap Trinh WinForm\DoAn\obj\Debug\DoAn.csproj.SuggestedBindingRedirects.cache
+D:\Lap Trinh WinForm\DoAn\obj\Debug\DoAn.Properties.Resources.resources
+D:\Lap Trinh WinForm\DoAn\obj\Debug\DoAn.csproj.GenerateResource.cache
+D:\Lap Trinh WinForm\DoAn\obj\Debug\DoAn.csproj.CoreCompileInputs.cache
+D:\Lap Trinh WinForm\DoAn\obj\Debug\DoAn.csproj.CopyComplete
+D:\Lap Trinh WinForm\DoAn\obj\Debug\DoAn.exe
+D:\Lap Trinh WinForm\DoAn\obj\Debug\DoAn.pdb
+D:\Lap Trinh WinForm\DoAn\obj\Debug\DoAn.fLogin.resources
+D:\Lap Trinh WinForm\DoAn\obj\Debug\DoAn.fMain.resources
+D:\Lap Trinh WinForm\DoAn\bin\Debug\Bunifu.Licensing.dll
+D:\Lap Trinh WinForm\DoAn\bin\Debug\Bunifu.UI.WinForms.dll
+D:\Lap Trinh WinForm\DoAn\bin\Debug\Bunifu.UI.WinForms.xml
+D:\Lap Trinh WinForm\DoAn\bin\Debug\MetroFramework.Design.dll
+D:\Lap Trinh WinForm\DoAn\bin\Debug\MetroFramework.dll
+D:\Lap Trinh WinForm\DoAn\bin\Debug\MetroFramework.Fonts.dll
+D:\Lap Trinh WinForm\DoAn\obj\Debug\DoAn.fLoading.resources
+D:\Lap Trinh WinForm\DoAn\obj\Debug\DoAn.fFrofile.resources
+D:\Lap Trinh WinForm\DoAn\obj\Debug\DoAn.fOverV.resources
+D:\Lap Trinh WinForm\DoAn\obj\Debug\DoAn.fDetailCp.resources
+D:\Lap Trinh WinForm\DoAn\obj\Debug\DoAn.fFroApply.resources
+D:\Lap Trinh WinForm\DoAn\obj\Debug\DoAn.UCListJob.resources
+D:\Lap Trinh WinForm\DoAn\obj\Debug\DoAn.UCOverV.resources
+D:\Lap Trinh WinForm\DoAn\obj\Debug\DoAn.UCDetailJob.resources
+D:\2024\winform\bai1\DoAn\bin\Debug\DoAn.exe.config
+D:\2024\winform\bai1\DoAn\bin\Debug\DoAn.exe
+D:\2024\winform\bai1\DoAn\bin\Debug\DoAn.pdb
+D:\2024\winform\bai1\DoAn\bin\Debug\Bunifu.Licensing.dll
+D:\2024\winform\bai1\DoAn\bin\Debug\Bunifu.UI.WinForms.dll
+D:\2024\winform\bai1\DoAn\bin\Debug\Guna.UI2.dll
+D:\2024\winform\bai1\DoAn\bin\Debug\MetroFramework.Design.dll
+D:\2024\winform\bai1\DoAn\bin\Debug\MetroFramework.dll
+D:\2024\winform\bai1\DoAn\bin\Debug\MetroFramework.Fonts.dll
+D:\2024\winform\bai1\DoAn\bin\Debug\Bunifu.UI.WinForms.xml
+D:\2024\winform\bai1\DoAn\obj\Debug\DoAn.csproj.AssemblyReference.cache
+D:\2024\winform\bai1\DoAn\obj\Debug\DoAn.fDetailCp.resources
+D:\2024\winform\bai1\DoAn\obj\Debug\DoAn.fFroApply.resources
+D:\2024\winform\bai1\DoAn\obj\Debug\DoAn.fLoading.resources
+D:\2024\winform\bai1\DoAn\obj\Debug\DoAn.fLogin.resources
+D:\2024\winform\bai1\DoAn\obj\Debug\DoAn.fMain.resources
+D:\2024\winform\bai1\DoAn\obj\Debug\DoAn.fFrofile.resources
+D:\2024\winform\bai1\DoAn\obj\Debug\DoAn.Properties.Resources.resources
+D:\2024\winform\bai1\DoAn\obj\Debug\DoAn.UCDetailJob.resources
+D:\2024\winform\bai1\DoAn\obj\Debug\DoAn.UCListJob.resources
+D:\2024\winform\bai1\DoAn\obj\Debug\DoAn.UCOverV.resources
+D:\2024\winform\bai1\DoAn\obj\Debug\DoAn.csproj.GenerateResource.cache
+D:\2024\winform\bai1\DoAn\obj\Debug\DoAn.csproj.CoreCompileInputs.cache
+D:\2024\winform\bai1\DoAn\obj\Debug\DoAn.csproj.CopyComplete
+D:\2024\winform\bai1\DoAn\obj\Debug\DoAn.exe
+D:\2024\winform\bai1\DoAn\obj\Debug\DoAn.pdb
+D:\2024\winform\bai1\DoAn\obj\Debug\DoAn.UCInformation.resources
+D:\Lap Trinh WinForm\DoAn -12-3\bin\Debug\DoAn.exe.config
+D:\Lap Trinh WinForm\DoAn -12-3\bin\Debug\DoAn.exe
+D:\Lap Trinh WinForm\DoAn -12-3\bin\Debug\DoAn.pdb
+D:\Lap Trinh WinForm\DoAn -12-3\bin\Debug\Bunifu.Licensing.dll
+D:\Lap Trinh WinForm\DoAn -12-3\bin\Debug\Bunifu.UI.WinForms.dll
+D:\Lap Trinh WinForm\DoAn -12-3\bin\Debug\Guna.UI2.dll
+D:\Lap Trinh WinForm\DoAn -12-3\bin\Debug\MetroFramework.Design.dll
+D:\Lap Trinh WinForm\DoAn -12-3\bin\Debug\MetroFramework.dll
+D:\Lap Trinh WinForm\DoAn -12-3\bin\Debug\MetroFramework.Fonts.dll
+D:\Lap Trinh WinForm\DoAn -12-3\bin\Debug\Bunifu.UI.WinForms.xml
+D:\Lap Trinh WinForm\DoAn -12-3\obj\Debug\DoAn.csproj.AssemblyReference.cache
+D:\Lap Trinh WinForm\DoAn -12-3\obj\Debug\DoAn.csproj.SuggestedBindingRedirects.cache
+D:\Lap Trinh WinForm\DoAn -12-3\obj\Debug\DoAn.fDetailCp.resources
+D:\Lap Trinh WinForm\DoAn -12-3\obj\Debug\DoAn.fFroApply.resources
+D:\Lap Trinh WinForm\DoAn -12-3\obj\Debug\DoAn.fLoading.resources
+D:\Lap Trinh WinForm\DoAn -12-3\obj\Debug\DoAn.fLogin.resources
+D:\Lap Trinh WinForm\DoAn -12-3\obj\Debug\DoAn.fMain.resources
+D:\Lap Trinh WinForm\DoAn -12-3\obj\Debug\DoAn.fFrofile.resources
+D:\Lap Trinh WinForm\DoAn -12-3\obj\Debug\DoAn.Properties.Resources.resources
+D:\Lap Trinh WinForm\DoAn -12-3\obj\Debug\DoAn.UCDetailJob.resources
+D:\Lap Trinh WinForm\DoAn -12-3\obj\Debug\DoAn.UCInformation.resources
+D:\Lap Trinh WinForm\DoAn -12-3\obj\Debug\DoAn.UCListJob.resources
+D:\Lap Trinh WinForm\DoAn -12-3\obj\Debug\DoAn.UCOverV.resources
+D:\Lap Trinh WinForm\DoAn -12-3\obj\Debug\DoAn.csproj.GenerateResource.cache
+D:\Lap Trinh WinForm\DoAn -12-3\obj\Debug\DoAn.csproj.CoreCompileInputs.cache
+D:\Lap Trinh WinForm\DoAn -12-3\obj\Debug\DoAn.csproj.CopyComplete
+D:\Lap Trinh WinForm\DoAn -12-3\obj\Debug\DoAn.exe
+D:\Lap Trinh WinForm\DoAn -12-3\obj\Debug\DoAn.pdb
+D:\2024\winform\DoAn -12-3\bin\Debug\DoAn.exe.config
+D:\2024\winform\DoAn -12-3\bin\Debug\DoAn.exe
+D:\2024\winform\DoAn -12-3\bin\Debug\DoAn.pdb
+D:\2024\winform\DoAn -12-3\bin\Debug\Bunifu.Licensing.dll
+D:\2024\winform\DoAn -12-3\bin\Debug\Bunifu.UI.WinForms.dll
+D:\2024\winform\DoAn -12-3\bin\Debug\Guna.UI2.dll
+D:\2024\winform\DoAn -12-3\bin\Debug\MetroFramework.Design.dll
+D:\2024\winform\DoAn -12-3\bin\Debug\MetroFramework.dll
+D:\2024\winform\DoAn -12-3\bin\Debug\MetroFramework.Fonts.dll
+D:\2024\winform\DoAn -12-3\bin\Debug\Bunifu.UI.WinForms.xml
+D:\2024\winform\DoAn -12-3\obj\Debug\DoAn.csproj.AssemblyReference.cache
+D:\2024\winform\DoAn -12-3\obj\Debug\DoAn.fDetailCp.resources
+D:\2024\winform\DoAn -12-3\obj\Debug\DoAn.fNotication.resources
+D:\2024\winform\DoAn -12-3\obj\Debug\DoAn.fLoading.resources
+D:\2024\winform\DoAn -12-3\obj\Debug\DoAn.fLogin.resources
+D:\2024\winform\DoAn -12-3\obj\Debug\DoAn.fMain.resources
+D:\2024\winform\DoAn -12-3\obj\Debug\DoAn.fFrofile.resources
+D:\2024\winform\DoAn -12-3\obj\Debug\DoAn.Properties.Resources.resources
+D:\2024\winform\DoAn -12-3\obj\Debug\DoAn.UCDetailJob.resources
+D:\2024\winform\DoAn -12-3\obj\Debug\DoAn.UCInformation.resources
+D:\2024\winform\DoAn -12-3\obj\Debug\DoAn.UCListJob.resources
+D:\2024\winform\DoAn -12-3\obj\Debug\DoAn.UCOverV.resources
+D:\2024\winform\DoAn -12-3\obj\Debug\DoAn.csproj.GenerateResource.cache
+D:\2024\winform\DoAn -12-3\obj\Debug\DoAn.csproj.CoreCompileInputs.cache
+D:\2024\winform\DoAn -12-3\obj\Debug\DoAn.csproj.CopyComplete
+D:\2024\winform\DoAn -12-3\obj\Debug\DoAn.exe
+D:\2024\winform\DoAn -12-3\obj\Debug\DoAn.pdb
+D:\Lap Trinh WinForm\DoAn -15-3\bin\Debug\DoAn.exe.config
+D:\Lap Trinh WinForm\DoAn -15-3\bin\Debug\DoAn.exe
+D:\Lap Trinh WinForm\DoAn -15-3\bin\Debug\DoAn.pdb
+D:\Lap Trinh WinForm\DoAn -15-3\bin\Debug\Bunifu.Licensing.dll
+D:\Lap Trinh WinForm\DoAn -15-3\bin\Debug\Bunifu.UI.WinForms.dll
+D:\Lap Trinh WinForm\DoAn -15-3\bin\Debug\Guna.UI2.dll
+D:\Lap Trinh WinForm\DoAn -15-3\bin\Debug\MetroFramework.Design.dll
+D:\Lap Trinh WinForm\DoAn -15-3\bin\Debug\MetroFramework.dll
+D:\Lap Trinh WinForm\DoAn -15-3\bin\Debug\MetroFramework.Fonts.dll
+D:\Lap Trinh WinForm\DoAn -15-3\bin\Debug\Bunifu.UI.WinForms.xml
+D:\Lap Trinh WinForm\DoAn -15-3\obj\Debug\DoAn.csproj.AssemblyReference.cache
+D:\Lap Trinh WinForm\DoAn -15-3\obj\Debug\DoAn.csproj.SuggestedBindingRedirects.cache
+D:\Lap Trinh WinForm\DoAn -15-3\obj\Debug\DoAn.fDetailCp.resources
+D:\Lap Trinh WinForm\DoAn -15-3\obj\Debug\DoAn.fNotication.resources
+D:\Lap Trinh WinForm\DoAn -15-3\obj\Debug\DoAn.fLoading.resources
+D:\Lap Trinh WinForm\DoAn -15-3\obj\Debug\DoAn.fLogin.resources
+D:\Lap Trinh WinForm\DoAn -15-3\obj\Debug\DoAn.fMain.resources
+D:\Lap Trinh WinForm\DoAn -15-3\obj\Debug\DoAn.fFrofile.resources
+D:\Lap Trinh WinForm\DoAn -15-3\obj\Debug\DoAn.Properties.Resources.resources
+D:\Lap Trinh WinForm\DoAn -15-3\obj\Debug\DoAn.UCDetailJob.resources
+D:\Lap Trinh WinForm\DoAn -15-3\obj\Debug\DoAn.UCInformation.resources
+D:\Lap Trinh WinForm\DoAn -15-3\obj\Debug\DoAn.UCListJob.resources
+D:\Lap Trinh WinForm\DoAn -15-3\obj\Debug\DoAn.UCOverV.resources
+D:\Lap Trinh WinForm\DoAn -15-3\obj\Debug\DoAn.csproj.GenerateResource.cache
+D:\Lap Trinh WinForm\DoAn -15-3\obj\Debug\DoAn.csproj.CoreCompileInputs.cache
+D:\Lap Trinh WinForm\DoAn -15-3\obj\Debug\DoAn.csproj.CopyComplete
+D:\Lap Trinh WinForm\DoAn -15-3\obj\Debug\DoAn.exe
+D:\Lap Trinh WinForm\DoAn -15-3\obj\Debug\DoAn.pdb
+D:\Lap Trinh WinForm\DoAn -15-3\obj\Debug\DoAn.UsCDetailNv.resources
+D:\Lap Trinh WinForm\DoAn -15-3\obj\Debug\DoAn.FormIntro.resources
+D:\Lap Trinh WinForm\DoAn -15-3\obj\Debug\DoAn.fSignUpNV.resources
+D:\Lap Trinh WinForm\DoAn -15-3\obj\Debug\DoAn.fSignUpNTD.resources
+D:\2024\winform\DoAn -15-3\bin\Debug\DoAn.exe.config
+D:\2024\winform\DoAn -15-3\bin\Debug\DoAn.exe
+D:\2024\winform\DoAn -15-3\bin\Debug\DoAn.pdb
+D:\2024\winform\DoAn -15-3\bin\Debug\Bunifu.Licensing.dll
+D:\2024\winform\DoAn -15-3\bin\Debug\Bunifu.UI.WinForms.dll
+D:\2024\winform\DoAn -15-3\bin\Debug\Guna.UI2.dll
+D:\2024\winform\DoAn -15-3\bin\Debug\MetroFramework.Design.dll
+D:\2024\winform\DoAn -15-3\bin\Debug\MetroFramework.dll
+D:\2024\winform\DoAn -15-3\bin\Debug\MetroFramework.Fonts.dll
+D:\2024\winform\DoAn -15-3\bin\Debug\Bunifu.UI.WinForms.xml
+D:\2024\winform\DoAn -15-3\obj\Debug\DoAn.csproj.AssemblyReference.cache
+D:\2024\winform\DoAn -15-3\obj\Debug\DoAn.fDetailCp.resources
+D:\2024\winform\DoAn -15-3\obj\Debug\DoAn.fNotication.resources
+D:\2024\winform\DoAn -15-3\obj\Debug\DoAn.fLoading.resources
+D:\2024\winform\DoAn -15-3\obj\Debug\DoAn.fLogin.resources
+D:\2024\winform\DoAn -15-3\obj\Debug\DoAn.fMain.resources
+D:\2024\winform\DoAn -15-3\obj\Debug\DoAn.fFrofile.resources
+D:\2024\winform\DoAn -15-3\obj\Debug\DoAn.FormIntro.resources
+D:\2024\winform\DoAn -15-3\obj\Debug\DoAn.fSignUpNTD.resources
+D:\2024\winform\DoAn -15-3\obj\Debug\DoAn.fSignUpNV.resources
+D:\2024\winform\DoAn -15-3\obj\Debug\DoAn.Properties.Resources.resources
+D:\2024\winform\DoAn -15-3\obj\Debug\DoAn.UCDetailJob.resources
+D:\2024\winform\DoAn -15-3\obj\Debug\DoAn.UCInformation.resources
+D:\2024\winform\DoAn -15-3\obj\Debug\DoAn.UCListJob.resources
+D:\2024\winform\DoAn -15-3\obj\Debug\DoAn.UCOverV.resources
+D:\2024\winform\DoAn -15-3\obj\Debug\DoAn.UsCDetailNv.resources
+D:\2024\winform\DoAn -15-3\obj\Debug\DoAn.csproj.GenerateResource.cache
+D:\2024\winform\DoAn -15-3\obj\Debug\DoAn.csproj.CoreCompileInputs.cache
+D:\2024\winform\DoAn -15-3\obj\Debug\DoAn.csproj.CopyComplete
+D:\2024\winform\DoAn -15-3\obj\Debug\DoAn.exe
+D:\2024\winform\DoAn -15-3\obj\Debug\DoAn.pdb
+D:\2024\winform\DoAn -15-3\obj\Debug\DoAn.UCFrofile.resources
+D:\Lap Trinh WinForm\DoAn -20-3\bin\Debug\DoAn.exe.config
+D:\Lap Trinh WinForm\DoAn -20-3\bin\Debug\DoAn.exe
+D:\Lap Trinh WinForm\DoAn -20-3\bin\Debug\DoAn.pdb
+D:\Lap Trinh WinForm\DoAn -20-3\bin\Debug\Bunifu.Licensing.dll
+D:\Lap Trinh WinForm\DoAn -20-3\bin\Debug\Bunifu.UI.WinForms.dll
+D:\Lap Trinh WinForm\DoAn -20-3\bin\Debug\Guna.UI2.dll
+D:\Lap Trinh WinForm\DoAn -20-3\bin\Debug\MetroFramework.Design.dll
+D:\Lap Trinh WinForm\DoAn -20-3\bin\Debug\MetroFramework.dll
+D:\Lap Trinh WinForm\DoAn -20-3\bin\Debug\MetroFramework.Fonts.dll
+D:\Lap Trinh WinForm\DoAn -20-3\bin\Debug\Bunifu.UI.WinForms.xml
+D:\Lap Trinh WinForm\DoAn -20-3\obj\Debug\DoAn.csproj.AssemblyReference.cache
+D:\Lap Trinh WinForm\DoAn -20-3\obj\Debug\DoAn.csproj.SuggestedBindingRedirects.cache
+D:\Lap Trinh WinForm\DoAn -20-3\obj\Debug\DoAn.fDetailCp.resources
+D:\Lap Trinh WinForm\DoAn -20-3\obj\Debug\DoAn.fNotication.resources
+D:\Lap Trinh WinForm\DoAn -20-3\obj\Debug\DoAn.fLoading.resources
+D:\Lap Trinh WinForm\DoAn -20-3\obj\Debug\DoAn.fLogin.resources
+D:\Lap Trinh WinForm\DoAn -20-3\obj\Debug\DoAn.fMain.resources
+D:\Lap Trinh WinForm\DoAn -20-3\obj\Debug\DoAn.fFrofile.resources
+D:\Lap Trinh WinForm\DoAn -20-3\obj\Debug\DoAn.FormIntro.resources
+D:\Lap Trinh WinForm\DoAn -20-3\obj\Debug\DoAn.fSignUpNTD.resources
+D:\Lap Trinh WinForm\DoAn -20-3\obj\Debug\DoAn.fSignUpNV.resources
+D:\Lap Trinh WinForm\DoAn -20-3\obj\Debug\DoAn.Properties.Resources.resources
+D:\Lap Trinh WinForm\DoAn -20-3\obj\Debug\DoAn.UCDetailJob.resources
+D:\Lap Trinh WinForm\DoAn -20-3\obj\Debug\DoAn.UCFrofile.resources
+D:\Lap Trinh WinForm\DoAn -20-3\obj\Debug\DoAn.UCInformation.resources
+D:\Lap Trinh WinForm\DoAn -20-3\obj\Debug\DoAn.UCListJob.resources
+D:\Lap Trinh WinForm\DoAn -20-3\obj\Debug\DoAn.UCOverV.resources
+D:\Lap Trinh WinForm\DoAn -20-3\obj\Debug\DoAn.UsCDetailNv.resources
+D:\Lap Trinh WinForm\DoAn -20-3\obj\Debug\DoAn.csproj.GenerateResource.cache
+D:\Lap Trinh WinForm\DoAn -20-3\obj\Debug\DoAn.csproj.CoreCompileInputs.cache
+D:\Lap Trinh WinForm\DoAn -20-3\obj\Debug\DoAn.csproj.CopyComplete
+D:\Lap Trinh WinForm\DoAn -20-3\obj\Debug\DoAn.exe
+D:\Lap Trinh WinForm\DoAn -20-3\obj\Debug\DoAn.pdb
+D:\Lap Trinh WinForm\DoAn -20-3\obj\Debug\DoAn.fProfileCty.resources
+D:\Lap Trinh WinForm\DoAn -20-3\obj\Debug\DoAn.UCListNv.resources
+D:\2024\winform\DoAn -20-3\bin\Debug\DoAn.exe.config
+D:\2024\winform\DoAn -20-3\bin\Debug\DoAn.exe
+D:\2024\winform\DoAn -20-3\bin\Debug\DoAn.pdb
+D:\2024\winform\DoAn -20-3\bin\Debug\Bunifu.Licensing.dll
+D:\2024\winform\DoAn -20-3\bin\Debug\Bunifu.UI.WinForms.dll
+D:\2024\winform\DoAn -20-3\bin\Debug\Guna.UI2.dll
+D:\2024\winform\DoAn -20-3\bin\Debug\MetroFramework.Design.dll
+D:\2024\winform\DoAn -20-3\bin\Debug\MetroFramework.dll
+D:\2024\winform\DoAn -20-3\bin\Debug\MetroFramework.Fonts.dll
+D:\2024\winform\DoAn -20-3\bin\Debug\Bunifu.UI.WinForms.xml
+D:\2024\winform\DoAn -20-3\obj\Debug\DoAn.csproj.AssemblyReference.cache
+D:\2024\winform\DoAn -20-3\obj\Debug\DoAn.fDetailCp.resources
+D:\2024\winform\DoAn -20-3\obj\Debug\DoAn.fNotication.resources
+D:\2024\winform\DoAn -20-3\obj\Debug\DoAn.fLoading.resources
+D:\2024\winform\DoAn -20-3\obj\Debug\DoAn.fProfileCty.resources
+D:\2024\winform\DoAn -20-3\obj\Debug\DoAn.fLogin.resources
+D:\2024\winform\DoAn -20-3\obj\Debug\DoAn.fMain.resources
+D:\2024\winform\DoAn -20-3\obj\Debug\DoAn.fFrofile.resources
+D:\2024\winform\DoAn -20-3\obj\Debug\DoAn.FormIntro.resources
+D:\2024\winform\DoAn -20-3\obj\Debug\DoAn.fSignUpNTD.resources
+D:\2024\winform\DoAn -20-3\obj\Debug\DoAn.fSignUpNV.resources
+D:\2024\winform\DoAn -20-3\obj\Debug\DoAn.Properties.Resources.resources
+D:\2024\winform\DoAn -20-3\obj\Debug\DoAn.UCDetailJob.resources
+D:\2024\winform\DoAn -20-3\obj\Debug\DoAn.UCFrofile.resources
+D:\2024\winform\DoAn -20-3\obj\Debug\DoAn.UCInformation.resources
+D:\2024\winform\DoAn -20-3\obj\Debug\DoAn.UCListJob.resources
+D:\2024\winform\DoAn -20-3\obj\Debug\DoAn.UCOVCompany.resources
+D:\2024\winform\DoAn -20-3\obj\Debug\DoAn.UCOverV.resources
+D:\2024\winform\DoAn -20-3\obj\Debug\DoAn.UCPostJob.resources
+D:\2024\winform\DoAn -20-3\obj\Debug\DoAn.UCProfileCty.resources
+D:\2024\winform\DoAn -20-3\obj\Debug\DoAn.UsCDetailNv.resources
+D:\2024\winform\DoAn -20-3\obj\Debug\DoAn.csproj.GenerateResource.cache
+D:\2024\winform\DoAn -20-3\obj\Debug\DoAn.csproj.CoreCompileInputs.cache
+D:\2024\winform\DoAn -20-3\obj\Debug\DoAn.csproj.CopyComplete
+D:\2024\winform\DoAn -20-3\obj\Debug\DoAn.exe
+D:\2024\winform\DoAn -20-3\obj\Debug\DoAn.pdb
+D:\Lap Trinh WinForm\DoAn-26-3\bin\Debug\DoAn.exe.config
+D:\Lap Trinh WinForm\DoAn-26-3\bin\Debug\DoAn.exe
+D:\Lap Trinh WinForm\DoAn-26-3\bin\Debug\DoAn.pdb
+D:\Lap Trinh WinForm\DoAn-26-3\bin\Debug\Bunifu.Licensing.dll
+D:\Lap Trinh WinForm\DoAn-26-3\bin\Debug\Bunifu.UI.WinForms.dll
+D:\Lap Trinh WinForm\DoAn-26-3\bin\Debug\Guna.UI2.dll
+D:\Lap Trinh WinForm\DoAn-26-3\bin\Debug\MetroFramework.Design.dll
+D:\Lap Trinh WinForm\DoAn-26-3\bin\Debug\MetroFramework.dll
+D:\Lap Trinh WinForm\DoAn-26-3\bin\Debug\MetroFramework.Fonts.dll
+D:\Lap Trinh WinForm\DoAn-26-3\bin\Debug\Bunifu.UI.WinForms.xml
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.csproj.AssemblyReference.cache
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.csproj.SuggestedBindingRedirects.cache
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.fDetailCp.resources
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.fNotication.resources
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.fLoading.resources
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.fProfileCty.resources
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.fLogin.resources
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.fMain.resources
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.fFrofile.resources
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.FormIntro.resources
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.fSignUpNTD.resources
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.fSignUpNV.resources
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.Properties.Resources.resources
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.UCSetting.resources
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.UCBlog.resources
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.UCHIstory.resources
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.UCDetailJob.resources
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.UCFrofile.resources
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.UCInformation.resources
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.UCListJob.resources
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.UCOVCompany.resources
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.UCOverV.resources
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.UCPostJob.resources
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.UCProfileCty.resources
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.UsCDetailNv.resources
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.csproj.GenerateResource.cache
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.csproj.CoreCompileInputs.cache
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.csproj.CopyComplete
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.exe
+D:\Lap Trinh WinForm\DoAn-26-3\obj\Debug\DoAn.pdb
+D:\2024\winform\DoAn-26-3\bin\Debug\DoAn.exe.config
+D:\2024\winform\DoAn-26-3\bin\Debug\DoAn.exe
+D:\2024\winform\DoAn-26-3\bin\Debug\DoAn.pdb
+D:\2024\winform\DoAn-26-3\bin\Debug\Bunifu.Licensing.dll
+D:\2024\winform\DoAn-26-3\bin\Debug\Bunifu.UI.WinForms.dll
+D:\2024\winform\DoAn-26-3\bin\Debug\Guna.UI2.dll
+D:\2024\winform\DoAn-26-3\bin\Debug\MetroFramework.Design.dll
+D:\2024\winform\DoAn-26-3\bin\Debug\MetroFramework.dll
+D:\2024\winform\DoAn-26-3\bin\Debug\MetroFramework.Fonts.dll
+D:\2024\winform\DoAn-26-3\bin\Debug\Bunifu.UI.WinForms.xml
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.csproj.AssemblyReference.cache
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.fDetailCp.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.fLoading.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.fLogin.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.fMain.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.fSignUpNTD.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.fSignUpNV.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.Properties.Resources.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.UCSetting.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.UCDetailJob.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.UCFrofile.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.UCListJob.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.UCOVCompany.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.UCOverV.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.csproj.GenerateResource.cache
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.csproj.CoreCompileInputs.cache
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.csproj.CopyComplete
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.exe
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.pdb
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.fChargePassword.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.UCListUV.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.fChargeImage.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.fAnnounce.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.fCreateJob.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.fStart.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.fListUVApply.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.fDetailUV.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.UCProfileCT.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.fListThongBao.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.Properties.UCListAnnounce.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.fCandidateCV.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.fPostCV.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.UCCV.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.UCListPostCV.resources
+D:\2024\winform\DoAn-26-3\obj\Debug\DoAn.fDetailAnnounce.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\bin\Debug\DoAn.exe.config
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\bin\Debug\DoAn.exe
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\bin\Debug\DoAn.pdb
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\bin\Debug\Bunifu.Licensing.dll
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\bin\Debug\Bunifu.UI.WinForms.dll
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\bin\Debug\Guna.UI2.dll
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\bin\Debug\MetroFramework.Design.dll
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\bin\Debug\MetroFramework.dll
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\bin\Debug\MetroFramework.Fonts.dll
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\bin\Debug\Bunifu.UI.WinForms.xml
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.csproj.AssemblyReference.cache
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.csproj.SuggestedBindingRedirects.cache
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.fCandidateCV.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.fDetailAnnounce.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.fPostCV.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.fListThongBao.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.fDetailUV.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.fChargeImage.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.fChargePassword.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.fDetailCp.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.fAnnounce.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.fLoading.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.fCreateJob.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.fLogin.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.fMain.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.fStart.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.fSignUpNTD.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.fSignUpNV.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.fListUVApply.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.Properties.Resources.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.Properties.UCListAnnounce.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.UCCV.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.UCListPostCV.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.UCProfileCT.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.UCListUV.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.UCSetting.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.UCDetailJob.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.UCFrofile.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.UCListJob.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.UCOVCompany.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.UCOverV.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.csproj.GenerateResource.cache
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.csproj.CoreCompileInputs.cache
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.csproj.CopyComplete
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.exe
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.pdb
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.F.UCBlank.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.UCCalendar.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.UCDay.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1)\obj\Debug\DoAn.FOppoint.resources
+D:\2024\winform\DoAn-26-3 (1)\bin\Debug\DoAn.exe.config
+D:\2024\winform\DoAn-26-3 (1)\bin\Debug\DoAn.exe
+D:\2024\winform\DoAn-26-3 (1)\bin\Debug\DoAn.pdb
+D:\2024\winform\DoAn-26-3 (1)\bin\Debug\Bunifu.Licensing.dll
+D:\2024\winform\DoAn-26-3 (1)\bin\Debug\Bunifu.UI.WinForms.dll
+D:\2024\winform\DoAn-26-3 (1)\bin\Debug\Guna.UI2.dll
+D:\2024\winform\DoAn-26-3 (1)\bin\Debug\MetroFramework.Design.dll
+D:\2024\winform\DoAn-26-3 (1)\bin\Debug\MetroFramework.dll
+D:\2024\winform\DoAn-26-3 (1)\bin\Debug\MetroFramework.Fonts.dll
+D:\2024\winform\DoAn-26-3 (1)\bin\Debug\Bunifu.UI.WinForms.xml
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.csproj.AssemblyReference.cache
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.fCandidateCV.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.fDetailAnnounce.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.FOppoint.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.fPostCV.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.fListThongBao.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.F.UCBlank.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.fDetailUV.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.fChargeImage.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.fChargePassword.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.fDetailCp.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.fAnnounce.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.fLoading.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.fCreateJob.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.fLogin.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.fMain.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.fStart.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.fSignUpNTD.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.fSignUpNV.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.fListUVApply.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.Properties.Resources.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.UCCalendar.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.UCDay.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.Properties.UCListAnnounce.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.UCCV.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.UCListPostCV.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.UCProfileCT.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.UCListUV.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.UCSetting.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.UCDetailJob.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.UCFrofile.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.UCListJob.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.UCOVCompany.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.UCOverV.resources
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.csproj.GenerateResource.cache
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.csproj.CoreCompileInputs.cache
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.csproj.CopyComplete
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.exe
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.pdb
+D:\2024\winform\DoAn-26-3 (1)\obj\Debug\DoAn.fDatailAppointtment.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\bin\Debug\DoAn.exe.config
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\bin\Debug\DoAn.exe
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\bin\Debug\DoAn.pdb
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\bin\Debug\Bunifu.Licensing.dll
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\bin\Debug\Bunifu.UI.WinForms.dll
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\bin\Debug\Guna.UI2.dll
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\bin\Debug\MetroFramework.Design.dll
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\bin\Debug\MetroFramework.dll
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\bin\Debug\MetroFramework.Fonts.dll
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\bin\Debug\Bunifu.UI.WinForms.xml
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.csproj.AssemblyReference.cache
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.csproj.SuggestedBindingRedirects.cache
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.fCandidateCV.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.fDatailAppointtment.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.fDetailAnnounce.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.FOppoint.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.fPostCV.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.fListThongBao.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.F.UCBlank.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.fDetailUV.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.fChargeImage.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.fChargePassword.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.fDetailCp.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.fAnnounce.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.fLoading.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.fCreateJob.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.fLogin.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.fMain.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.fStart.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.fSignUpNTD.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.fSignUpNV.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.fListUVApply.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.Properties.Resources.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.UCCalendar.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.UCDay.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.Properties.UCListAnnounce.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.UCCV.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.UCListPostCV.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.UCProfileCT.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.UCListUV.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.UCSetting.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.UCDetailJob.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.UCFrofile.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.UCListJob.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.UCOVCompany.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.UCOverV.resources
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.csproj.GenerateResource.cache
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.csproj.CoreCompileInputs.cache
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.csproj.CopyComplete
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.exe
+D:\Lap Trinh WinForm\DoAn-26-3 (1) (1)\obj\Debug\DoAn.pdb
+D:\Lap Trinh WinForm\Nhom12_AppFindJob\obj\Debug\DoAn.csproj.AssemblyReference.cache
+D:\Lap Trinh WinForm\Nhom12_AppFindJob\obj\Debug\DoAn.csproj.SuggestedBindingRedirects.cache
+D:\Lap Trinh WinForm\Nhom12_AppFindJob\obj\Debug\DoAn.exe
+D:\Lap Trinh WinForm\Nhom12_AppFindJob\obj\Debug\DoAn.pdb
